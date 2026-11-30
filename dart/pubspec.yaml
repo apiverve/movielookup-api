@@ -1,0 +1,16 @@
+name: apiverve_movielookup
+description: "Movie Lookup returns the record of a film from its title, IMDb id or Wikidata id: release year and date, runtime, genres, countries, languages, director and cast. Paid plans add writers, producers, composer, cinematographer, editor, studios, distributors, awards, box office, budget, filming locations, franchise links and a 0-100 movie rating with acclaim and popularity scores. Covers about 450,000 films and filmed works: features, animation, documentaries, shorts, TV films, music videos and more."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/movielookup?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/movielookup-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
