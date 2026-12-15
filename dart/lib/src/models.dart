@@ -77,6 +77,7 @@ class MovielookupData {
 }
 
 class MovielookupDataMoviesItem {
+  String? id;
   String? title;
   String? originalTitle;
   num? year;
@@ -110,6 +111,7 @@ class MovielookupDataMoviesItem {
   MovielookupDataMoviesItemIds? ids;
 
   MovielookupDataMoviesItem({
+    this.id,
     this.title,
     this.originalTitle,
     this.year,
@@ -144,6 +146,7 @@ class MovielookupDataMoviesItem {
   });
 
   factory MovielookupDataMoviesItem.fromJson(Map<String, dynamic> json) => MovielookupDataMoviesItem(
+      id: json['id'],
       title: json['title'],
       originalTitle: json['originalTitle'],
       year: json['year'],
@@ -238,18 +241,15 @@ class MovielookupDataMoviesItemScores {
 class MovielookupDataMoviesItemIds {
   String? imdb;
   String? tmdb;
-  String? wikidata;
 
   MovielookupDataMoviesItemIds({
     this.imdb,
     this.tmdb,
-    this.wikidata,
   });
 
   factory MovielookupDataMoviesItemIds.fromJson(Map<String, dynamic> json) => MovielookupDataMoviesItemIds(
       imdb: json['imdb'],
       tmdb: json['tmdb'],
-      wikidata: json['wikidata'],
     );
 }
 

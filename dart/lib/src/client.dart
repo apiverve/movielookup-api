@@ -52,7 +52,7 @@ final _formatPatterns = {
 /// * [title] - Film title to search, e.g. Inception. Use title, imdb or id [maxLength: 200]
 /// * [year] - Release year, to pick one of several films with the same title [min: 1870, max: 2100]
 /// * [imdb] - IMDb title id (tt1375666) or IMDb title URL [maxLength: 80]
-/// * [id] - Wikidata id, e.g. Q25188 [maxLength: 12]
+/// * [id] - APIVerve film id from an earlier Movie Lookup or Filmography response (the id field) [maxLength: 12]
 /// * [limit] - Maximum films to return for a title search (1-10) [min: 1, max: 10]
 /// * [cast] - Return the full cast instead of the top 5
 class MovielookupClient {
