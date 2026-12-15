@@ -32,6 +32,7 @@ declare module '@apiverve/movielookup' {
   }
   
   interface Movie {
+      id:                  null | string;
       title:               null | string;
       originalTitle:       null | string;
       year:                number | null;
@@ -72,9 +73,8 @@ declare module '@apiverve/movielookup' {
   }
   
   interface IDS {
-      imdb:     null | string;
-      tmdb:     null | string;
-      wikidata: null | string;
+      imdb: null | string;
+      tmdb: null | string;
   }
   
   interface Scores {

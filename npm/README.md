@@ -1,6 +1,6 @@
 # Movie Lookup API
 
-Movie Lookup returns the record of a film from its title, IMDb id or Wikidata id: release year and date, runtime, genres, countries, languages, director and cast. Paid plans add writers, producers, composer, cinematographer, editor, studios, distributors, awards, box office, budget, filming locations, franchise links and a 0-100 movie rating with acclaim and popularity scores. Covers about 450,000 films and filmed works: features, animation, documentaries, shorts, TV films, music videos and more.
+Movie Lookup returns the record of a film from its title, IMDb id or APIVerve id: release year and date, runtime, genres, countries, languages, director and cast. Paid plans add writers, producers, composer, cinematographer, editor, studios, distributors, awards, box office, budget, filming locations, franchise links and a 0-100 movie rating with acclaim and popularity scores. Covers about 450,000 films and filmed works: features, animation, documentaries, shorts, TV films, music videos and more.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/movielookup.svg)](https://www.npmjs.com/package/@apiverve/movielookup)
 
@@ -60,7 +60,7 @@ var query = {
   title: "Inception",
   year: 2010,
   imdb: "tt1375666",
-  id: "Q25188",
+  id: "fm_c2ui8qx5",
   limit: 1,
   cast: false
 };
@@ -85,7 +85,7 @@ var query = {
   title: "Inception",
   year: 2010,
   imdb: "tt1375666",
-  id: "Q25188",
+  id: "fm_c2ui8qx5",
   limit: 1,
   cast: false
 };
@@ -111,7 +111,7 @@ async function makeRequest() {
   title: "Inception",
   year: 2010,
   imdb: "tt1375666",
-  id: "Q25188",
+  id: "fm_c2ui8qx5",
   limit: 1,
   cast: false
 };
@@ -138,6 +138,7 @@ async function makeRequest() {
     "count": 1,
     "movies": [
       {
+        "id": "fm_c2ui8qx5",
         "title": "Inception",
         "originalTitle": "Inception",
         "year": 2010,
@@ -254,8 +255,7 @@ async function makeRequest() {
         },
         "ids": {
           "imdb": "tt1375666",
-          "tmdb": "27205",
-          "wikidata": "Q25188"
+          "tmdb": "27205"
         }
       }
     ],
