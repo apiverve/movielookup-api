@@ -15,7 +15,7 @@ use APIVerve\Movielookup\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['title' => 'Inception', 'year' => 2010, 'imdb' => 'tt1375666', 'id' => 'Q25188', 'limit' => 1, 'cast' => true]);
+ * $response = $client->execute(['title' => 'Inception', 'year' => 2010, 'imdb' => 'tt1375666', 'id' => 'fm_c2ui8qx5', 'limit' => 1, 'cast' => true]);
  * print_r($response);
  * ```
  *
