@@ -1,6 +1,6 @@
 # [Movie Lookup API](https://apiverve.com/marketplace/movielookup?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Movie Lookup returns the record of a film from its title, IMDb id or Wikidata id: release year and date, runtime, genres, countries, languages, director and cast. Paid plans add writers, producers, composer, cinematographer, editor, studios, distributors, awards, box office, budget, filming locations, franchise links and a 0-100 movie rating with acclaim and popularity scores. Covers about 450,000 films and filmed works: features, animation, documentaries, shorts, TV films, music videos and more.
+Movie Lookup returns the record of a film from its title, IMDb id or APIVerve id: release year and date, runtime, genres, countries, languages, director and cast. Paid plans add writers, producers, composer, cinematographer, editor, studios, distributors, awards, box office, budget, filming locations, franchise links and a 0-100 movie rating with acclaim and popularity scores. Covers about 450,000 films and filmed works: features, animation, documentaries, shorts, TV films, music videos and more.
 
 The Movie Lookup API provides a simple, reliable way to integrate movie lookup functionality into your applications. Built for developers who need production-ready movie lookup capabilities without the complexity of building from scratch.
 
@@ -34,7 +34,7 @@ async function callMovieLookupAPI() {
             title: 'Inception',
             year: 2010,
             imdb: 'tt1375666',
-            id: 'Q25188'
+            id: 'fm_c2ui8qx5'
         });
 
         const response = await fetch(`https://api.apiverve.com/v1/movielookup?${params}`, {
@@ -57,7 +57,7 @@ callMovieLookupAPI();
 ### Using cURL
 
 ```bash
-curl -X GET "https://api.apiverve.com/v1/movielookup?title=Inception&year=2010&imdb=tt1375666&id=Q25188" \
+curl -X GET "https://api.apiverve.com/v1/movielookup?title=Inception&year=2010&imdb=tt1375666&id=fm_c2ui8qx5" \
   -H "x-api-key: YOUR_API_KEY_HERE"
 ```
 
@@ -218,6 +218,7 @@ A real response from the Movie Lookup API:
     "count": 1,
     "movies": [
       {
+        "id": "fm_c2ui8qx5",
         "title": "Inception",
         "originalTitle": "Inception",
         "year": 2010,
@@ -334,8 +335,7 @@ A real response from the Movie Lookup API:
         },
         "ids": {
           "imdb": "tt1375666",
-          "tmdb": "27205",
-          "wikidata": "Q25188"
+          "tmdb": "27205"
         }
       }
     ],

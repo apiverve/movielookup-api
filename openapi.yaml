@@ -3,7 +3,7 @@ info:
   title: Movie Lookup
   description: >-
     Movie Lookup returns the record of a film from its title, IMDb id or
-    Wikidata id: release year and date, runtime, genres, countries, languages,
+    APIVerve id: release year and date, runtime, genres, countries, languages,
     director and cast. Paid plans add writers, producers, composer,
     cinematographer, editor, studios, distributors, awards, box office, budget,
     filming locations, franchise links and a 0-100 movie rating with acclaim and
@@ -25,7 +25,7 @@ paths:
     get:
       summary: Movie Lookup
       description: >-
-        Get a film by title, IMDb id or Wikidata id: year, runtime, genres, cast
+        Get a film by title, IMDb id or APIVerve id: year, runtime, genres, cast
         and crew, awards, box office and its APIVerve rating
       operationId: movielookup
       parameters:
@@ -55,8 +55,10 @@ paths:
           schema:
             type: string
           required: false
-          description: Wikidata id, e.g. Q25188
-          example: Q25188
+          description: >-
+            APIVerve film id from an earlier Movie Lookup or Filmography
+            response (the id field)
+          example: fm_c2ui8qx5
         - name: limit
           in: query
           schema:
@@ -95,7 +97,8 @@ paths:
                   query: Inception
                   count: 1
                   movies:
-                    - title: Inception
+                    - id: fm_c2ui8qx5
+                      title: Inception
                       originalTitle: Inception
                       year: 2010
                       releaseDate: '2010-07-08'
@@ -194,7 +197,6 @@ paths:
                       ids:
                         imdb: tt1375666
                         tmdb: '27205'
-                        wikidata: Q25188
                   dataAsOf: '2026-11-22'
         '401':
           description: Your request was not authorized, or your API Key was invalid
