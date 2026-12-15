@@ -29,7 +29,7 @@ namespace APIVerve.API.MovieLookup
         public string Imdb { get; set; }
 
         /// <summary>
-        /// Wikidata id, e.g. Q25188
+        /// APIVerve film id from an earlier Movie Lookup or Filmography response (the id field)
         /// </summary>
         [JsonProperty("id")]
         public string Id { get; set; }

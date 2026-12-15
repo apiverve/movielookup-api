@@ -1,7 +1,7 @@
 Movie Lookup API
 ============
 
-Movie Lookup returns the record of a film from its title, IMDb id or Wikidata id: release year and date, runtime, genres, countries, languages, director and cast. Paid plans add writers, producers, composer, cinematographer, editor, studios, distributors, awards, box office, budget, filming locations, franchise links and a 0-100 movie rating with acclaim and popularity scores. Covers about 450,000 films and filmed works: features, animation, documentaries, shorts, TV films, music videos and more.
+Movie Lookup returns the record of a film from its title, IMDb id or APIVerve id: release year and date, runtime, genres, countries, languages, director and cast. Paid plans add writers, producers, composer, cinematographer, editor, studios, distributors, awards, box office, budget, filming locations, franchise links and a 0-100 movie rating with acclaim and popularity scores. Covers about 450,000 films and filmed works: features, animation, documentaries, shorts, TV films, music videos and more.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.MovieLookup.svg)](https://www.nuget.org/packages/APIVerve.API.MovieLookup)
@@ -63,7 +63,7 @@ class Program
             Title = "Inception",
             Year = 2010,
             Imdb = "tt1375666",
-            Id = "Q25188",
+            Id = "fm_c2ui8qx5",
             Limit = 1,
             Cast = true
         };
@@ -132,7 +132,7 @@ public class Example
             Title = "Inception",
             Year = 2010,
             Imdb = "tt1375666",
-            Id = "Q25188",
+            Id = "fm_c2ui8qx5",
             Limit = 1,
             Cast = true
         };
@@ -169,7 +169,7 @@ public class Example
             Title = "Inception",
             Year = 2010,
             Imdb = "tt1375666",
-            Id = "Q25188",
+            Id = "fm_c2ui8qx5",
             Limit = 1,
             Cast = true
         };
@@ -211,7 +211,7 @@ public class Example
             Title = "Inception",
             Year = 2010,
             Imdb = "tt1375666",
-            Id = "Q25188",
+            Id = "fm_c2ui8qx5",
             Limit = 1,
             Cast = true
         };
@@ -272,7 +272,7 @@ public class Example
             Title = "Inception",
             Year = 2010,
             Imdb = "tt1375666",
-            Id = "Q25188",
+            Id = "fm_c2ui8qx5",
             Limit = 1,
             Cast = true
         };
@@ -318,7 +318,7 @@ var queryOptions = new MovieLookupQueryOptions {
     Title = "Inception",
     Year = 2010,
     Imdb = "tt1375666",
-    Id = "Q25188",
+    Id = "fm_c2ui8qx5",
     Limit = 1,
     Cast = true
 };
@@ -349,7 +349,7 @@ var queryOptions = new MovieLookupQueryOptions {
     Title = "Inception",
     Year = 2010,
     Imdb = "tt1375666",
-    Id = "Q25188",
+    Id = "fm_c2ui8qx5",
     Limit = 1,
     Cast = true
 };
@@ -372,7 +372,7 @@ var queryOptions = new MovieLookupQueryOptions {
     Title = "Inception",
     Year = 2010,
     Imdb = "tt1375666",
-    Id = "Q25188",
+    Id = "fm_c2ui8qx5",
     Limit = 1,
     Cast = true
 };
@@ -389,7 +389,7 @@ var queryOptions = new MovieLookupQueryOptions {
     Title = "Inception",
     Year = 2010,
     Imdb = "tt1375666",
-    Id = "Q25188",
+    Id = "fm_c2ui8qx5",
     Limit = 1,
     Cast = true
 };
@@ -415,6 +415,7 @@ using (var apiClient = new MovieLookupAPIClient("[YOUR_API_KEY]"))
     "count": 1,
     "movies": [
       {
+        "id": "fm_c2ui8qx5",
         "title": "Inception",
         "originalTitle": "Inception",
         "year": 2010,
@@ -531,8 +532,7 @@ using (var apiClient = new MovieLookupAPIClient("[YOUR_API_KEY]"))
         },
         "ids": {
           "imdb": "tt1375666",
-          "tmdb": "27205",
-          "wikidata": "Q25188"
+          "tmdb": "27205"
         }
       }
     ],

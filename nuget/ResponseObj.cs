@@ -47,6 +47,9 @@ namespace APIVerve.API.MovieLookup
 
     public partial class Movie
     {
+        [JsonProperty("id")]
+        public string Id { get; set; }
+
         [JsonProperty("title")]
         public string Title { get; set; }
 
@@ -160,9 +163,6 @@ namespace APIVerve.API.MovieLookup
 
         [JsonProperty("tmdb")]
         public long? Tmdb { get; set; }
-
-        [JsonProperty("wikidata")]
-        public string Wikidata { get; set; }
     }
 
     public partial class Scores
